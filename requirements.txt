@@ -1,0 +1,9 @@
+unicodedata
+numpy
+pandas
+matplotlib
+seaborn
+collections
+sklearn
+tensorflow
+pyarabic
